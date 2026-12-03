@@ -1,0 +1,139 @@
+{
+  "schema_version": "devops-evidence-source-manifest/v1",
+  "evaluation_time": "2026-08-04T00:00:00",
+  "sources": [
+    {
+      "source_id": "delivery-dashboard",
+      "system": "Fictional Delivery Dashboard",
+      "format": "json",
+      "path": "data/devops_evidence_api_pull.json",
+      "record_filter": "dashboard",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "api://delivery-dashboard/migration-2026-07-24"
+      ]
+    },
+    {
+      "source_id": "api-evidence-pull",
+      "system": "Fictional DevOps API Gateway",
+      "format": "json",
+      "path": "data/devops_evidence_api_pull.json",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "api://delivery-dashboard/migration-2026-07-24",
+        "api://ci-cd/deployments/108",
+        "api://incident-service/inc-042",
+        "api://git/pull-requests/weekly-trend",
+        "api://git/pull-requests/2841",
+        "api://retrospectives/migration-retro-17",
+        "api://architecture/rfc-42",
+        "api://pulse/migration-survey-24",
+        "api://pulse/migration-survey-ambiguous",
+        "api://stakeholder-feedback/interviews-july"
+      ]
+    },
+    {
+      "source_id": "ci-cd",
+      "system": "Fictional CI/CD",
+      "format": "text",
+      "path": "data/logs/ci_cd.log",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "file://data/logs/ci_cd.log#ci-108",
+        "file://data/logs/ci_cd.log#ci-109",
+        "file://data/logs/ci_cd.log#rollup-5w"
+      ]
+    },
+    {
+      "source_id": "incident-service",
+      "system": "Fictional Incident Service",
+      "format": "text",
+      "path": "data/logs/incidents.log",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "file://data/logs/incidents.log#inc-039",
+        "file://data/logs/incidents.log#inc-040",
+        "file://data/logs/incidents.log#inc-041",
+        "file://data/logs/incidents.log#inc-042"
+      ]
+    },
+    {
+      "source_id": "pull-requests",
+      "system": "Fictional Git Review",
+      "format": "csv",
+      "path": "data/devops_operational_events.csv",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "csv://devops_operational_events.csv#pr-window-w27",
+        "csv://devops_operational_events.csv#pr-window-w28",
+        "csv://devops_operational_events.csv#pr-window-w29",
+        "csv://devops_operational_events.csv#pr-2841",
+        "csv://devops_operational_events.csv#deploy-105",
+        "csv://devops_operational_events.csv#deploy-106",
+        "csv://devops_operational_events.csv#deploy-107",
+        "csv://devops_operational_events.csv#deploy-108",
+        "csv://devops_operational_events.csv#deploy-109"
+      ]
+    },
+    {
+      "source_id": "retrospective",
+      "system": "Fictional Retrospective Service",
+      "format": "markdown",
+      "path": "data/logs/retrospective.md",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "file://data/logs/retrospective.md#migration-retro-17"
+      ]
+    },
+    {
+      "source_id": "architecture-review",
+      "system": "Fictional Architecture Review",
+      "format": "markdown",
+      "path": "data/logs/architecture_review.md",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "file://data/logs/architecture_review.md#migration-rfc-42"
+      ]
+    },
+    {
+      "source_id": "stakeholder-notes",
+      "system": "Fictional Stakeholder Notes",
+      "format": "markdown",
+      "path": "data/logs/stakeholder_notes.md",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": 14,
+      "source_refs": [
+        "file://data/logs/stakeholder_notes.md#stakeholder-interviews-july"
+      ]
+    },
+    {
+      "source_id": "devops-metrics",
+      "system": "Fictional Telemetry Dataset",
+      "format": "csv",
+      "path": "data/devops_metrics.csv",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": null,
+      "source_refs": [
+        "csv://devops_metrics.csv"
+      ]
+    },
+    {
+      "source_id": "mdp-scenarios",
+      "system": "Fictional MDP Scenario CSV",
+      "format": "csv",
+      "path": "data/devops_mdp_scenarios.csv",
+      "authorization": "synthetic-teaching",
+      "freshness_window_days": null,
+      "source_refs": [
+        "csv://devops_mdp_scenarios.csv"
+      ]
+    }
+  ]
+}

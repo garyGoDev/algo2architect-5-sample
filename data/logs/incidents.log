@@ -1,0 +1,7 @@
+2026-07-09T11:20:00Z inc-039 SEV3 config mismatch manual_workarounds=0 affected_services=orders-api
+2026-07-15T14:40:00Z inc-040 SEV2 contract drift manual_workarounds=2 affected_services=payments-api,billing-api
+2026-07-20T19:45:00Z inc-041 SEV2 shared-contract timeout manual_workarounds=3 affected_services=orders-api,payments-api
+2026-07-23T02:10:00Z inc-042 SEV1 repeated manual schema patches manual_workarounds=6 affected_services=orders-api,payments-api,billing-api
+2026-07-23T02:24:00Z inc-042 postmortem-note "The team avoided difficult API-boundary decisions and patched schemas at runtime."
+2026-07-24T11:30:00Z inc-042 follow-up "Ownership of the shared migration contract remains unclear."
+2026-07-25T16:00:00Z incident-rollup window=w27..w29 incidents_with_manual_patches_per_week=0_to_1_to_2 manual_workarounds_total=11

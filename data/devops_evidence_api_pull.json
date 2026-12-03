@@ -1,0 +1,130 @@
+{
+  "schema_version": "devops-evidence-api/v1",
+  "pull_id": "pull-migration-observation-2026-07",
+  "pulled_at": "2026-07-25T16:00:00",
+  "evaluation_time": "2026-08-04T00:00:00",
+  "tenant": "Fictional Northwind Engineering",
+  "authorization": "synthetic-teaching",
+  "pagination": {
+    "page": 1,
+    "page_size": 50,
+    "has_next": false
+  },
+  "records": [
+    {
+      "record_id": "dash-migration-90",
+      "source_id": "delivery-dashboard",
+      "source_type": "dashboard",
+      "source_ref": "api://delivery-dashboard/migration-2026-07-24",
+      "observed_at": "2026-07-24T16:00:00",
+      "correlation_group": "migration-green-24",
+      "status": "green",
+      "migration_complete_percent": 90,
+      "summary": "Executive migration dashboard shows 90% complete with green ticket-closure and milestone indicators."
+    },
+    {
+      "record_id": "deploy-108",
+      "source_id": "ci-cd",
+      "source_type": "deployment",
+      "source_ref": "api://ci-cd/deployments/108",
+      "observed_at": "2026-07-22T09:15:00",
+      "correlation_group": "migration-window-july",
+      "status": "failed",
+      "measurement_window": "2026-06-22..2026-07-26 (5 weeks)",
+      "deployments_total": 7,
+      "deployments_failed": 2,
+      "lead_time_days": 7.8,
+      "deployment_frequency_per_week": 1.4,
+      "change_failure_rate": 0.286,
+      "summary": "Deployment 108 failed and triggered rollback across orders-api, payments-api, and billing-api; 5-week rollup recorded 7 deployments with 2 failures, 7.8d recent lead time, 1.4/wk frequency, and 28.6% change-failure rate."
+    },
+    {
+      "record_id": "incident-042",
+      "source_id": "incident-service",
+      "source_type": "incident",
+      "source_ref": "api://incident-service/inc-042",
+      "observed_at": "2026-07-23T02:10:00",
+      "correlation_group": "migration-rfc-42",
+      "severity": "SEV1",
+      "manual_workarounds": 6,
+      "shared_contract_changes": 4,
+      "summary": "SEV1 incident at 02:10 required 6 manual runtime schema patches across shared contracts; postmortem noted unclear contract ownership."
+    },
+    {
+      "record_id": "pr-trend-july",
+      "source_id": "pull-requests",
+      "source_type": "pull_request",
+      "source_ref": "api://git/pull-requests/weekly-trend",
+      "observed_at": "2026-07-24T17:00:00",
+      "correlation_group": "migration-rfc-42",
+      "measurement_window": "w27..w29 (3 weeks)",
+      "prs_w27_total": 12,
+      "prs_w27_rework": 1,
+      "mean_pr_size_w27": 430,
+      "prs_w28_total": 10,
+      "prs_w28_rework": 3,
+      "mean_pr_size_w28": 560,
+      "prs_w29_total": 7,
+      "prs_w29_rework": 4,
+      "mean_pr_size_w29": 740,
+      "summary": "Cross-service PR contract rework climbed over three consecutive weeks: w27 1/12 (8.3%, mean 430 lines), w28 3/10 (30.0%, mean 560 lines), w29 4/7 (57.1%, mean 740 lines)."
+    },
+    {
+      "record_id": "pr-2841",
+      "source_id": "pull-requests",
+      "source_type": "pull_request",
+      "source_ref": "api://git/pull-requests/2841",
+      "observed_at": "2026-07-23T14:20:00",
+      "correlation_group": "migration-rfc-42",
+      "pr_size_lines": 780,
+      "services_touched": 5,
+      "manual_contract_edits": 3,
+      "summary": "Open PR 2841 touches 5 services (780 lines) and required 3 manual cross-service contract edits."
+    },
+    {
+      "record_id": "retro-migration-17",
+      "source_id": "retrospective",
+      "source_type": "retrospective",
+      "source_ref": "api://retrospectives/migration-retro-17",
+      "observed_at": "2026-07-21T10:00:00",
+      "correlation_group": "migration-retro-17",
+      "summary": "Engineers reported repeated late-night schema handoffs, avoidance of difficult API-boundary discussions, and exhaustion after manual reconciliations."
+    },
+    {
+      "record_id": "rfc-migration-42",
+      "source_id": "architecture-review",
+      "source_type": "architecture_review",
+      "source_ref": "api://architecture/rfc-42",
+      "observed_at": "2026-07-23T15:30:00",
+      "correlation_group": "migration-rfc-42",
+      "summary": "RFC-42 design review logged five services sharing unowned contracts, repeated manual cross-service workarounds, and unverified reversibility."
+    },
+    {
+      "record_id": "survey-migration-24",
+      "source_id": "survey",
+      "source_type": "survey",
+      "source_ref": "api://pulse/migration-survey-24",
+      "observed_at": "2026-07-24T09:00:00",
+      "correlation_group": "migration-retro-17",
+      "summary": "Team pulse responses echoed the retrospective's exhaustion and late-night coordination churn."
+    },
+    {
+      "record_id": "survey-migration-ambiguous",
+      "source_id": "survey",
+      "source_type": "survey",
+      "source_ref": "api://pulse/migration-survey-ambiguous",
+      "observed_at": "2026-07-24T09:00:00",
+      "correlation_group": "pulse-july",
+      "response_text": "We are coping. Things are busy but manageable."
+    },
+    {
+      "record_id": "stakeholder-july-25",
+      "source_id": "stakeholder-notes",
+      "source_type": "stakeholder_feedback",
+      "source_ref": "api://stakeholder-feedback/interviews-july",
+      "observed_at": "2026-07-25T13:00:00",
+      "correlation_group": "stakeholder-interviews-july",
+      "summary": "Approval cycles now span multiple meetings and product representatives have been missing weekly migration planning sessions."
+    }
+  ]
+}

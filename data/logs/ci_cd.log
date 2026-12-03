@@ -1,0 +1,9 @@
+2026-07-08T10:15:00Z ci-104 deployment orders-api succeeded window=w27 lead_time=5.1d deployments_week=2.0 change_failure_rate=0.00 (0/2 failed)
+2026-07-15T14:20:00Z ci-106 deployment payments-api failed window=w28 lead_time=6.2d deployments_week=2.0 change_failure_rate=0.50 (1/2 failed)
+2026-07-18T08:30:00Z ci-107 deployment orders-api succeeded window=w28 lead_time=6.2d deployments_week=2.0 manual_contract_edits=1
+2026-07-21T10:42:00Z ci-107 contract verification warning window=w29 shared_contract=payments-v2 status=manual-review
+2026-07-22T09:15:00Z ci-108 deployment orders-api failed window=w29 lead_time=7.8d manual_schema_patch=true
+2026-07-22T09:18:00Z ci-108 rollback triggered window=w29 manual_schema_patch=true affected_services=orders-api,payments-api,billing-api
+2026-07-23T15:05:00Z ci-109 deployment shared-contracts succeeded window=w29 lead_time=8.1d manual_contract_edits=3
+2026-07-24T16:00:00Z ci-109 dashboard refresh migration_complete_percent=90 status=green
+2026-07-25T16:00:00Z rollup-5w window=2026-06-22..2026-07-26 deployments_total=7 deployments_failed=2 deployment_frequency=1.4/wk change_failure_rate=0.286 lead_time_recent=7.8d
